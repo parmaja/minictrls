@@ -797,8 +797,13 @@ begin
 end;
 
 procedure TSynMultiProcSyn.Next;
+var
+  old: Integer;
 begin
+  old := Processors.Current.Parent.Run;
   Processors.Current.Next;
+  {if Processors.Current.Parent.Run = old then
+    raise exception.Create('TSynMultiProcSyn.Next failed to get Next @ ' + ClassName);}
 end;
 
 function TSynMultiProcSyn.GetDefaultAttribute(Index: integer): TSynHighlighterAttributes;

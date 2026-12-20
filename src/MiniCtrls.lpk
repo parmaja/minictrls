@@ -19,7 +19,7 @@
     </CompilerOptions>
     <Description Value="MiniCtrls Lazarus library"/>
     <Version Major="1"/>
-    <Files Count="47">
+    <Files Count="48">
       <Item1>
         <Filename Value="PHPUtils.pas"/>
         <UnitName Value="PHPUtils"/>
@@ -209,6 +209,10 @@
         <Filename Value="syn/mnSynHighlighterJSON5.pas"/>
         <UnitName Value="mnSynHighlighterJSON5"/>
       </Item47>
+      <Item48>
+        <Filename Value="syn/mnSynHighlighterMarkdown.pas"/>
+        <UnitName Value="mnSynHighlighterMarkdown"/>
+      </Item48>
     </Files>
     <CompatibilityMode Value="True"/>
     <RequiredPkgs Count="4">

@@ -26,6 +26,7 @@
     'if,'+
     'in,'+
     'local,'+
+    'new,'+
     'nil,'+
     'not,'+
     'or,'+
